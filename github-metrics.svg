@@ -226,7 +226,7 @@
                     <rect mask="url(#languages-bar)" x="454.8415478719103" y="0" width="2.722652375824185" height="8" fill="#663399"/>
                     <rect mask="url(#languages-bar)" x="457.56420024773445" y="0" width="1.0945434578106579" height="8" fill="#f1e05a"/>
                     <rect mask="url(#languages-bar)" x="458.65874370554513" y="0" width="0.7616769321795095" height="8" fill="#384d54"/>
-                    <rect mask="url(#languages-bar)" x="459.4204206377247" y="0" width="0.5795793622754108" height="8" fill="#3ac486"/>
+                    <rect mask="url(#languages-bar)" x="459.4204206377247" y="0" width="0.5795793622754108" height="8" fill="#0DC09D"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -273,7 +273,7 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#3ac486" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                            <path fill="#0DC09D" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Nextflow
                     </div>
@@ -281,7 +281,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 4 Dec 2026, 11:46:38  with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 5 Dec 2026, 04:51:55  with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
